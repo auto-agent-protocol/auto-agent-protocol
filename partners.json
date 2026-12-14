@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-10-24",
+  "updated": "2026-12-14",
   "partners": [
     {
       "name": "A2A Protocol",
@@ -9,6 +9,15 @@
       "description": "The Agent2Agent open standard that AAP profiles. A2A defines how independently built AI agents discover one another and exchange typed messages; AAP adds the automotive vocabulary on top of A2A v1.0 without changing the wire. Accepted in August 2026 as a Growth Stage project at the Agentic AI Foundation, which A2A describes as Linux Foundation-directed.",
       "links": [
         { "label": "A2A Protocol", "url": "https://a2a-protocol.org" }
+      ]
+    },
+    {
+      "name": "Dealer Data One",
+      "type": "Organization",
+      "role": "AAP implementation",
+      "description": "Runs AI agents for car dealerships. The agent for its demonstration dealership, Demo Motors, advertises all five core AAP 4.0.0 skills over A2A, MCP and PAP.",
+      "links": [
+        { "label": "Dealer Data One", "url": "https://dealerdata.one" }
       ]
     },
     {
